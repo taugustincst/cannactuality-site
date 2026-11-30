@@ -1395,6 +1395,98 @@ This brief is regulatory reporting and education for licensed cannabis vendors, 
 
 ---
 
+Source: https://cannactuality.com/briefs/regulatory-watch-update-november-2026.html
+
+Research Brief · Regulatory Watch
+
+# Regulatory Watch Update: The Stay, the Missing FDA Lists, and the State Hemp Split
+
+Published November 30, 2026 · CannActuality Research Desk · For licensed vendors and product teams
+
+### Key takeaways
+
+- Broader rescheduling is still undecided. The ALJ stay expired when reply briefs closed on November 5, 2026, but as of November 28 no recommended decision had been found in the broader proceeding to move all marijuana to Schedule III (Cogent Law). Adult-use marijuana remains Schedule I; the April 28, 2026 medical order remains in force and was not vacated.
+
+- The November 29 supply-chain cutoff is paused, in part. On November 25 the D.C. Circuit administratively stayed DEA's October 30 timely-applicant guidance insofar as it covers timely applicants' state-licensed medical activity with entities that are neither registrants nor timely applicants. The stay is not a ruling on the merits, sets no decision date, and was still in effect when November 29 arrived.
+
+- FDA's cannabinoid lists are still missing. The three lists and the added "container" information were due February 10, 2026. They remained unpublished as of November 9 (Congressional Research Service, via Marijuana Moment), November 17 (Hemp Law Group), and November 26 (CannaLabs Consulting) — so classification calls that the lists were meant to settle still rest on operators' own records.
+
+- November 12 has passed; December 11 has not moved. Cannabinoids the plant cannot naturally produce lost federal hemp status on November 12. As of November 26, no bill that would move the December 11 effective date for the rest of the hemp redefinition had passed either chamber.
+
+- States are splitting on hemp. By High Times' count of state law as of November 2026, 16 states will remain hemp "islands" after December 11, 25 go dark, and 9 remain unclear — while Minnesota's cannabis office states plainly that the federal change does not change Minnesota's lower-potency hemp edible law.
+
+This brief refreshes our October 2026 regulatory watch (regulatory-watch-2026-10.html) and the implementation detail in our medical-channel brief (medical-channel-economics-schedule-iii-2026.html). Every status below was re-verified against the cited source on or before November 30, 2026. Where a source reports an absence — no decision, no list, no passed bill — we give the date through which that source checked.
+
+## Rescheduling after the stay: briefing closed, decision still pending
+
+The October brief reported that Chief Administrative Law Judge Derek C. Julius stayed the broader rescheduling proceedings on September 29, 2026 while he considered admitting a September 23, 2026 GAO report, then admitted the report on October 22 and set briefs due October 29 with replies due November 5, the stay expiring by its own terms at the end of that schedule. That schedule has now run. Cogent Law, reviewing the proceeding, reports that it had not found a recommended decision as of November 28, 2026, and notes that the regulations set no deadline for the judge to issue one; parties may file exceptions within 20 days after a recommended decision is served. A separate status review dated November 19, 2026 reached the same result: no recommended decision listed on DEA's docket page and no final rule rescheduling marijuana as a whole in the Federal Register.
+
+What has not changed matters as much. The April 28, 2026 final order (91 Fed. Reg. 22714) — FDA-approved marijuana products and marijuana under qualifying state medical licenses in Schedule III — remains in effect. Petitions challenging that order are pending in the D.C. Circuit, including the May 22, 2026 petition by Nebraska, Indiana, and Louisiana (No. 26-1130); as of November 19, no court decision vacating the order had been found. On taxes, the same November 19 review found no published IRS notice, revenue procedure, or regulation implementing the promised § 280E guidance, even though "Guidance under §280E" is listed in the 2026–2027 Priority Guidance Plan. Medical operators are still modeling relief without the formal guidance that would settle allocation for mixed medical and adult-use businesses.
+
+## The new stay: November 29 arrived under a court pause
+
+The largest development since November 11 is not in the rescheduling hearing at all. On October 30, 2026, DEA issued its first registrations — more than 900 dispensaries across Alabama, Florida, Mississippi, South Dakota, Texas, Virginia, and West Virginia — and published timely-applicant guidance expecting registrants and timely applicants to establish compliant supply chains by November 29, 2026, transacting in Schedule III medical marijuana only with other registrants or timely applicants. Buchalter's client alert, current as of November 4, put DEA's published timely-applicant list at 6,983 locations and warned that a licensee outside the federal system would become a commercial dead end after November 29.
+
+Operators challenged the guidance in the D.C. Circuit (Standard Wellness Utah, LLC v. DEA, No. 26-1324, consolidated with Nos. 26-1325 and 26-1329); the government opposed the emergency stay motions on November 23. On November 25, a three-judge panel (Judges Rao, Walker, and Garcia) issued a one-page per curiam order, Document #2205508, administratively staying the October 30 document "insofar as it relates to Timely Applicants' engagement in schedule III medical marijuana activities that are in conformity with a state-issued license and are with entities that are neither federal registrants nor Timely Applicants." The court stated the stay gives it time to consider the emergency motions and "should not be construed in any way as a ruling on the merits." Marijuana Moment's November 25 reporting adds that North Dakota, Utah, and West Virginia filed an amicus brief siding with the challenging businesses. WeedPress's timeline, last reviewed November 29, confirms the limited stay remained in effect pending further order when November 29 arrived, that CourtListener listed November 25 as the last known filing date in No. 26-1324, and that the April 28 final rule was not vacated. Read the pause narrowly: it covers the specified timely-applicant transactions, it is temporary, and it grants no registration and no adult-use or interstate authorization.
+
+## FDA's cannabinoid list: nine months past due, still unpublished
+
+Section 781 directed FDA, within 90 days of enactment, to publish three lists — all cannabinoids known to FDA to be capable of being naturally produced by cannabis; all THC-class cannabinoids known to be naturally occurring in the plant; and all other known cannabinoids with similar effects, or marketed to have similar effects — plus additional information on the term "container." The deadline was February 10, 2026. Marijuana Moment reported on November 9 that FDA still had not published any of these items, citing a Congressional Research Service Legal Sidebar (LSB11496) published in late October — at least the third time CRS had noted the delay — and that FDA representatives had not replied to its requests for an update. Hemp Law Group's November 17 status review and CannaLabs Consulting's review current as of November 26 both record the same absence.
+
+The practical consequence is classification without the reference list. CannaLabs notes that the naturally-occurring-versus-synthetic call now rests on operators' own manufacturing records, and that HHC sits in the disputed middle: whether the plant can make it determines whether the November 12 or the December 11 date applies, and FDA has published none of the lists that would settle the call. Product teams should document the classification basis for every cannabinoid input, SKU by SKU, rather than treating any single molecule's date as settled.
+
+## State hemp laws: the December 11 split is now visible
+
+The November 12 step is complete: intermediate and finished products containing cannabinoids the plant cannot naturally produce lost federal hemp status on that date. The rest of the redefinition — the 0.3% total-THC plant standard counting THCA, and the 0.4 mg total-THC cap per finished container — takes effect December 11, 2026 unless Congress acts. As of November 26, no bill that would move December 11 had passed either chamber (CannaLabs Consulting). The replacement-framework option newest to the field, the Hemp Guardrails Act (S. 5736), was introduced November 17 by Senators Sheehy and Klobuchar and referred to the Senate HELP Committee; as of November 17, none of the standalone delay, repeal, or replacement bills had advanced past committee (Hemp Law Group). Pressure runs the other way as well: on November 23, Senator Budd and 13 Senate colleagues wrote to the President urging that December 11 be held with no further extension, and Hemp Law Group records the White House position that the September 30-day delay would be the last extension it supports. December 11 is also the day the current federal funding law runs out, which is the remaining legislative vehicle to watch — a vehicle, not a promise.
+
+Federal status and state status are about to diverge. High Times, reviewing each state's hemp statutes, regulations, and agency guidance as of November 2026, counts 16 states that will remain hemp islands after December 11 — where products above the federal cap keep circulating under state law — 25 that go dark, and 9 still unclear, with seven of its calls provisional; 13 of the 16 islands have no legal adult-use cannabis. Its state examples: Illinois moved products above 0.4 mg into licensed dispensaries on November 12, New Jersey wrote the cap into state law in January 2026, Ohio has largely limited intoxicating hemp to dispensaries since March, and Rhode Island adopts the federal definition on December 11 with no transition period. Minnesota's Office of Cannabis Management states the divergence directly: the federal change "does not change how Minnesota law defines lower-potency hemp edible (LPHE) products" or their legality under state law, while warning that many state-compliant products will become federally noncompliant and that interstate import and export endorsements were written under the old federal definition. A state-law island is not a federal safe harbor, and it is not an interstate channel: the 2018 Farm Bill's shipment protection reaches only what fits the federal definition.
+
+Two further state items belong on the watch list. In Iowa, Board of Pharmacy Notice of Intended Action ARC 0756D, published November 25, would add marijuana, marijuana extract, and naturally derived delta-9 THC to Iowa Schedule III only in an FDA-approved prescription drug product; it remains a proposal, with written comments and a public hearing on December 15, 2026. In California, nothing in this cycle changes the AB 8 position reported in October: the Department of Cannabis Control's hemp enforcement summary, last reviewed November 5, 2026, still frames intoxicating hemp products as belonging in the licensed cannabis framework, with full integration on January 1, 2028. California roadmaps should not be re-based on the federal court stay, which concerns federal medical registration guidance, not AB 8.
+
+## What this means for product teams
+
+- Do not re-plan supply chains around the stay — or around its absence. The November 25 stay is limited, temporary, and expressly not a merits ruling. Keep counterparty DEA-status records current either way; the diligence file is valuable under both outcomes, and the court's next order can arrive without a schedule.
+
+- Keep broad rescheduling off launch calendars. Briefing in the ALJ proceeding closed November 5 and no recommended decision had been found as of November 28; the regulations set no deadline for one. Adult-use products remain Schedule I products in roadmap assumptions.
+
+- Self-classify every cannabinoid input, in writing. With FDA's lists unpublished as of November 26, the natural-versus-synthesized determination for each input — HHC above all — is a documented judgment call, not a lookup. Keep the manufacturing records that support each call.
+
+- Plan to December 11 as the operative hemp date. No delay or replacement bill had passed either chamber as of November 26, the newest framework bill is in committee, and organized Senate pressure is pushing to hold the date. A funding-bill change is possible; it is not a plan.
+
+- Map hemp SKUs state by state, not nationally. The island/dark/unclear split (16 / 25 / 9 by High Times' count) means the same SKU can keep a state-law channel in one state, move to licensed dispensaries in a second, and lose its channel in a third — and no island status restores interstate shipping or federal compliance.
+
+- Hold the § 280E position steady. No formal IRS guidance had been published as of November 19. Keep segregating medical and adult-use revenue and expenses so either allocation outcome can be applied when guidance lands.
+
+### Sources
+
+- WeedPress, "A Timeline of Federal Marijuana Rescheduling, 2023–2026," last reviewed November 29, 2026 (April 28 final rule; October 30 timely-applicant document; November 25 administrative stay still in effect November 29; Iowa ARC 0756D) — weedpress.org (https://weedpress.org/federal-marijuana-rescheduling-timeline/)
+
+- Cogent Law Group, "DEA Hearing Ends: Transcript and Brief Rules," updated November 28, 2026 (no recommended decision found as of November 28; no regulatory deadline for the judge) — cogentlaw.com (https://cogentlaw.com/latest-news/dea-cannabis-rescheduling-hearing-closes-july-2026)
+
+- Marijuana Moment, "Federal Court Pauses DEA Medical Marijuana Rules That Companies And States Say Will Upend Markets And Patient Access," November 25, 2026 (D.C. Circuit administrative stay, quoted order; state amicus brief) — marijuanamoment.net (https://www.marijuanamoment.net/federal-court-pauses-dea-medical-marijuana-rules-that-companies-and-states-say-will-upend-markets-and-patient-access/)
+
+- Buchalter, client alert, "DEA Schedule III Medical Cannabis Registrations and the November 29 Supply-Chain Deadline," current as of November 4, 2026 (6,983 timely-applicant locations; November 29 counterparty rules) — buchalter.com (https://www.buchalter.com/insights/dea-scheduling-iii-requirements-for-cannabis/)
+
+- Hemp Dollars, "Marijuana Rescheduling and 280E: Status as of Nov 2026," November 19, 2026 (no recommended decision or final rule; April order challenges pending, No. 26-1130; no published IRS § 280E guidance) — hempdollars.com (https://hempdollars.com/marijuana-rescheduling-280e-investors/)
+
+- Marijuana Moment, "FDA Is 9 Months Late In Publishing Legally Mandated Hemp Guidance, And Congressional Researchers Are Calling The Agency Out," November 9, 2026 (three FDA lists and container information due February 10, 2026, unpublished; CRS Legal Sidebar LSB11496) — marijuanamoment.net (https://www.marijuanamoment.net/fda-is-9-months-late-in-publishing-legally-mandated-hemp-guidance-and-congressional-researchers-are-calling-the-agency-out/)
+
+- CannaLabs Consulting, "Hemp Ban 2026: What Changes Dec 11 and the Bills to Stop It," status as of November 26, 2026 (no bill moving December 11 had passed either chamber; FDA lists never published; HHC classification disputed) — cannalabsconsulting.com (https://cannalabsconsulting.com/intoxicating-hemp-ban-2026-extraction-operators/)
+
+- Hemp Law Group, "Federal Hemp Ban 2026: Where Things Stand," current as of November 17, 2026 (Hemp Guardrails Act, S. 5736, filed November 17; standalone bills in committee; White House last-extension position) — hemplawgroup.com (https://www.hemplawgroup.com/news/federal-hemp-ban-2026-where-things-stand)
+
+- High Times, "Washington Is About to Ban Most Hemp THC. Some States Will Keep Selling It Anyway," November 2026 (16 islands / 25 dark / 9 unclear count; Illinois, New Jersey, Ohio, and Rhode Island state actions) — hightimes.com (https://hightimes.com/news/hemp-ban-states-keep-selling-thc-december-11/)
+
+- Minnesota Office of Cannabis Management, "Federal Hemp Changes," accessed November 30, 2026 (federal change does not change Minnesota LPHE law; interstate endorsement warning) — mn.gov (https://mn.gov/ocm/businesses/resources/hemp/federal-hemp-changes.jsp?shem=aimgspe,i3ppal,)
+
+- U.S. Senator Ted Budd, press release, "Budd Urges Trump to Close Dangerous Federal Hemp Loophole…," November 23, 2026 (letter with 13 Senate colleagues urging December 11 be held) — budd.senate.gov (https://www.budd.senate.gov/2026/11/23/budd-urges-trump-to-close-dangerous-federal-hemp-loophole-to-keep-intoxicating-thc-products-out-of-the-hands-of-children/)
+
+- California Department of Cannabis Control, "Hemp for enforcement agencies," last reviewed November 5, 2026 (AB 8 enforcement summary) — cannabis.ca.gov (https://www.cannabis.ca.gov/cannabis-laws/hemp/hemp-enforcement/)
+
+CannActuality briefs are market research and education for licensed cannabis vendors. They are not legal, medical, or investment advice, and they make no health or benefit claims about cannabis products. Figures are as reported by the cited publishers. Intended for adults 21+.
+
+---
+
 Source: https://cannactuality.com/briefs/retail-buyer-assortment-flat-market-2026.html
 
 Research Brief · Retail Buying

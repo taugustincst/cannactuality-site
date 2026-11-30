@@ -11,15 +11,16 @@ or medical advice" note; publication date on the page.
 
 ## Open
 
-1. **Regulatory watch update: rescheduling after the stay, FDA's cannabinoid list, and state hemp laws** — Refresh the October 2026 regulatory brief with whatever the ALJ, FDA, and state legislatures have done since; re-date and re-verify every status.
-2. **Concentrates' niche: who is still buying, and what premium means there** — Concentrates fell 9.6% in CA April 2026 data but remain a high-value enthusiast category; map the surviving segments for targeted, smaller-run product development.
-3. **Packaging and claims compliance as a design input, 2026** — Child-resistance, labeling, and advertising restrictions by major state, framed as design constraints to brief packaging teams with — not legal advice.
-4. **Cultivar and chemotype stability: genetics as a product spec** — How much of finished-product variance is genetic vs environmental; what seed/clone sourcing and chemotype verification mean for brands buying biomass.
-5. **Irrigation and substrate systems: coco, rockwool, living soil** — Compare the controlled evidence on yield, consistency, cost, and failure modes across the three dominant substrate strategies.
-6. **Integrated pest management and microbial control for licensed cultivation** — Predatory controls, UV-C, and sanitation protocols vs the state microbial testing limits they have to pass; what the evidence supports at commercial scale.
-7. **Extraction inputs: how biomass quality decisions price into oil** — Fresh-frozen vs cured material, storage before extraction, and grade segregation — the upstream choices that determine extract cost and quality.
+1. **Concentrates' niche: who is still buying, and what premium means there** — Concentrates fell 9.6% in CA April 2026 data but remain a high-value enthusiast category; map the surviving segments for targeted, smaller-run product development.
+2. **Packaging and claims compliance as a design input, 2026** — Child-resistance, labeling, and advertising restrictions by major state, framed as design constraints to brief packaging teams with — not legal advice.
+3. **Cultivar and chemotype stability: genetics as a product spec** — How much of finished-product variance is genetic vs environmental; what seed/clone sourcing and chemotype verification mean for brands buying biomass.
+4. **Irrigation and substrate systems: coco, rockwool, living soil** — Compare the controlled evidence on yield, consistency, cost, and failure modes across the three dominant substrate strategies.
+5. **Integrated pest management and microbial control for licensed cultivation** — Predatory controls, UV-C, and sanitation protocols vs the state microbial testing limits they have to pass; what the evidence supports at commercial scale.
+6. **Extraction inputs: how biomass quality decisions price into oil** — Fresh-frozen vs cured material, storage before extraction, and grade segregation — the upstream choices that determine extract cost and quality.
 
 ## Done
+
+- 2026-11-30 — **Regulatory Watch Update: The Stay, the Missing FDA Lists, and the State Hemp Split** (`briefs/regulatory-watch-update-november-2026.html`)
 
 - 2026-11-23 — **Retail Buyer Brief: Assortment Planning for a Flat Market** (`briefs/retail-buyer-assortment-flat-market-2026.html`)
 - 2026-11-16 — **Flavor as a Development Discipline: What the 2026 Flavor Data Says Across Vapes, Gummies, and Beverages** (`briefs/flavor-as-development-discipline-2026.html`)
