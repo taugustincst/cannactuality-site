@@ -6,6 +6,82 @@ Index: https://cannactuality.com/llms.txt
 
 ---
 
+Source: https://cannactuality.com/briefs/concentrates-niche-premium-2026.html
+
+Research Brief · Category Deep-Dive
+
+# Concentrates' Niche: Who Is Still Buying, and What Premium Means There
+
+Published December 7, 2026 · CannActuality Research Desk · For licensed vendors and product teams
+
+### Key takeaways
+
+- Concentrates are a small, shrinking standalone category: $15.43 million in California in April 2026, down 9.6% year over year (Headset data reported by KOLAS), and $1.24 billion nationally — 5.0% of tracked US sales — down 4.6% in the 12 months ending September 2026 (Headset).
+
+- The category did not disappear; it concentrated. In California in November 2026, concentrates rose 3.1% year over year to $15.7 million, with rosin the largest segment at about 41% of concentrate sales and up 9.8% (Headset, snapshot December 3, 2026).
+
+- Younger buyers are the growth pocket inside the niche: Gen Z concentrate sales rose 8.2% in California from January through August 2026 while Millennial concentrate sales fell 6.9% (Headset), and Gen Z and Millennials together accounted for more than three-quarters of US concentrate spend in the September 2025–August 2026 window reported by Artrix from Headset category data.
+
+- Premium here no longer means potency alone. Reporting in 2026 consistently ties the resilient tier to process, cultivar, batch transparency, and limited, small-batch runs — rosin sales rose 8.1% year over year in an otherwise flat-to-declining extract market (BDSA, reported by mg Magazine).
+
+## A small category that stopped being a mass category
+
+Start with scale, in the right window for each figure. Nationally, Headset puts concentrates at $1.24 billion and 5.0% of tracked sales in the 12 months ending September 2026, down 4.6% year over year, in a $24.6 billion tracked market that itself grew 1.5%. Cannabis Business Times, citing Headset data supplied to it, put the share at 5.2% in the first quarter of 2026 — the same order of magnitude, a different window. MJBizDaily's July 2026 retail reporting likewise placed concentrates fifth nationally, at about 5.2% of market share. Three windows, one conclusion: standalone concentrates are roughly one dollar in twenty, and the share is not expanding.
+
+California shows the volatility inside that stability. April 2026 was weak — $15.43 million, down 9.6% year over year, in a state market down 7.1% overall that month. By November 2026, Headset's California page showed concentrates outperforming the broader state market: $15.7 million, up 3.1% year over year, with units up 7.7% while the state total fell 2.1%. A category this small can swing from decline to growth on segment mix, not on a broad return of buyers. Product teams should read month-to-month moves accordingly: check which segment moved before concluding that demand itself moved.
+
+## Who is still buying: three surviving segments
+
+1. The process-led enthusiast. This is the segment retailers describe most consistently. MJBizDaily reported in July 2026 that, for most retailers, concentrates remain a smaller slice of sales, but concentrate buyers spend more than buyers of other categories and account for a disproportionate share of purchasing — described by one California Hash Week organiser as the industry's “super consumers.” A Sonoma County and San Francisco retailer quoted in the same report said concentrates were about 7% of that retailer's sales, while its highest-value customers were premium concentrate buyers seeking specialty, limited-edition, and small-batch products. That is a loyalty segment, not a volume segment: fewer buyers, higher engagement, and a willingness to seek out specific producers and batches.
+
+2. The rosin buyer. Rosin is now the centre of the California category. Headset's November 2026 California data put rosin at about 41% of concentrate sales, with sales up 9.8% year over year, while live resin — the second-largest segment — fell 1.7% and badder/budder fell 6.0%; hash, from a much smaller base, rose 20.0%. Nationally, BDSA data reported by mg Magazine in July 2026 showed rosin sales up 8.1% year over year while the wider extract market was flat to declining, and the number of rosin products on the market expanded 11%. Cannabis Business Times, citing BDSA, counted about 1,500 rosin brands and 37,000 rosin products nationally, against just under 300 brands and about 2,200 hash products. The implication is competition inside the premium tier itself: rosin is resilient and crowded at the same time, so “solventless” alone is no longer a differentiator — cultivar, batch, and producer identity have to carry the distinction.
+
+3. The younger buyer arriving through finished formats. Headset's January–August 2026 California analysis found Gen Z was the only age group growing sales in the state, including +8.2% in concentrates, while Millennials fell 6.9% in concentrates over the same period. Artrix's September 2026 review of Headset category data added that Gen Z and Millennials combined for more than three-quarters of US concentrate spend in the September 2025–August 2026 window. Artrix's useful caution is that this does not prove younger buyers prefer any single standalone format: the same review argues the growth question is whether traditional jar formats keep pace with buyers who expect clear product information and self-contained, finished formats. In other words, the extract can remain premium while the interface changes — concentrates also supply vapes, edibles, and infused pre-rolls, categories that are counted separately from standalone concentrates in Headset's taxonomy, as MJBizDaily noted in July 2026.
+
+## What “premium” means in this category now
+
+Premium has shifted from a potency claim to an evidence claim. mg Magazine's July 2026 analysis, drawing on BDSA, framed the change on the retail floor as a move from asking primarily about potency to asking how a product was made, what its terpene profile is, and whether a batch-specific certificate of analysis is available. It described rosin as a labor-intensive, craft-oriented, solventless product — made without hydrocarbon or alcohol-based extraction solvents, using ice water, heat, pressure, and mechanical separation — and solvent-based products such as live resin, wax, and badder as a distinct tier with different production economics and different uses, including in infused pre-rolls and vape formulations.
+
+California's November segment table shows the same positioning in relative terms: rosin was the largest segment and the growing one, while the larger-volume, lower-positioned segments declined. Read together, the sources do not support “charge more because it is stronger.” They support a narrower claim: buyers in the surviving tier pay a premium for a legible process, a named cultivar, a small and identifiable batch, and documentation they can check — and they stop paying it when those things are asserted without evidence.
+
+That also defines the failure mode. A premium concentrate with no cultivar information, no batch documentation, no clear extraction method on the label, and no reason for its run size is just an expensive jar in a category that fell 9.6% in California in April. The premium is the information, not the adjective.
+
+## What this means for product teams
+
+- Size the run to the niche, not to the old category. At 5.0% of US tracked sales and down 4.6% nationally in the year to September 2026, standalone concentrates reward smaller, targeted runs with a named buyer — process-led enthusiasts, rosin buyers, or younger buyers in finished formats — over broad, undifferentiated launches.
+
+- Lead with rosin, but differentiate inside it. Rosin was about 41% of California concentrate sales in November 2026 and grew 9.8%, yet BDSA counted about 1,500 rosin brands nationally. Cultivar selection, batch identity, and producer provenance are the remaining differentiation; the extraction label alone is table stakes.
+
+- Make premium legible on the pack and the batch page. Extraction method, cultivar, batch, and a link to batch-specific test documentation answer the questions mg Magazine reported buyers now ask first. If the label cannot explain the premium, the product does not have one.
+
+- Design a finished-format path for the same extract. Gen Z concentrate sales grew 8.2% in California in January–August 2026 while the traditional standalone category shrank nationally. Test whether the same extract, clearly identified, performs in a self-contained format before assuming younger buyers have rejected the extract itself.
+
+- Track segments, not just the category total. California moved from −9.6% in April to +3.1% in November on segment mix — rosin and hash up, live resin and badder down in November. A single category total would have hidden every decision-relevant move in both months.
+
+- Do not build a holiday plan around 7/10. MJBizDaily reported that 7/10 in 2026 delivered only a 4% lift over a normal Friday in Sweed tracking, against a 136% spike on 4/20, and that concentrates were 5% of purchases that day. The surviving segment buys year-round; plan drops and limited runs on batch readiness, not on a manufactured concentrate holiday.
+
+### Sources
+
+- KOLAS, “California Cannabis 2026: Market Guide for Buyers & Retailers” (2026), reporting Headset California market data for April 2026 (concentrates $15.43 million, −9.6% year over year; state total about $311 million, −7.1%) — kolas.com (https://kolas.com/blog/category-essential/california-cannabis-market-trends-2026/)
+
+- Headset, “Cannabis Industry Statistics 2026: US Sales Data,” last updated October 3, 2026 (12 months ending September 2026: concentrates $1.24 billion, 5.0% share, −4.6%; total tracked US sales $24.6 billion, +1.5%) — headset.io (https://www.headset.io/data/cannabis-industry-statistics)
+
+- Headset, “California Cannabis Prices and Trends,” data snapshot December 3, 2026 (November 2026: concentrates $15.7 million, +3.1% year over year, units +7.7%; rosin about 41% of concentrate sales, +9.8%; live resin −1.7%; badder/budder −6.0%; hash +20.0%) — headset.io (https://www.headset.io/markets/california)
+
+- Headset, “Headset's Mitchell Laferla Presents California Cannabis Data at IgniteIt's Market Spotlight: California,” October 7, 2026 (January–August 2026: Gen Z concentrates +8.2%, Millennials concentrates −6.9%; Gen Z the only age group growing sales in California) — headset.io (https://www.headset.io/blog/mitchell-laferla-igniteit-california-recap-2026)
+
+- MJBizDaily, “For retailers, cannabis concentrates draw loyal customers,” July 20, 2026 (concentrates fifth nationally at about 5.2% share; high-value concentrate buyers; retailer reporting concentrates at about 7% of its sales; 7/10 lift of 4% in Sweed tracking versus 136% on 4/20; concentrates 5% of 7/10 purchases) — mjbizdaily.com (https://mjbizdaily.com/news/falling-prices-are-bringing-concentrates-to-a-wider-market/616961/)
+
+- mg Magazine, “What's Driving Demand for Premium Cannabis Concentrates?,” July 14, 2026, reporting BDSA data (rosin sales +8.1% year over year in a flat-to-declining extract market; rosin product count +11%; shift from potency questions to process, terpene profile, and certificate-of-analysis questions) — mgmagazine.com (https://mgmagazine.com/retail-brands/retailing-merchandising/premium-cannabis-concentrates-retail-demand/)
+
+- Cannabis Business Times, “Hash Sales Small Piece of Cannabis Pie, But Some Markets Are Feasting,” May 11, 2026 (Headset: concentrates 5.2% of US sales in Q1 2026; BDSA: about 1,500 rosin brands and 37,000 rosin products, versus just under 300 hash brands and about 2,200 hash products) — cannabisbusinesstimes.com (https://www.cannabisbusinesstimes.com/business-issues-benchmarks/cannabis-consumer-trends/news/15824780/hash-sales-small-piece-of-cannabis-pie-but-some-markets-are-feasting)
+
+- Artrix, “Is Gen Z Losing Interest in Cannabis Concentrates?,” last updated September 7, 2026, reporting Headset category data for September 2025–August 2026 (Gen Z and Millennials combined for more than three-quarters of US concentrate spend; finished-format interpretation presented as a strategy hypothesis) — artrixglobal.com (https://www.artrixglobal.com/blog/gen-z-cannabis-concentrates-format-shift/)
+
+CannActuality briefs are market research and education for licensed cannabis vendors. They are not legal, medical, or investment advice, and they make no health or benefit claims about cannabis products. Figures are as reported by the cited publishers. Intended for adults 21+.
+
+---
+
 Source: https://cannactuality.com/briefs/consumer-trends-2026.html
 
 Research Brief · Consumer Trends
