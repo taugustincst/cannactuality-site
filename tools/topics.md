@@ -11,14 +11,14 @@ or medical advice" note; publication date on the page.
 
 ## Open
 
-1. **Packaging and claims compliance as a design input, 2026** — Child-resistance, labeling, and advertising restrictions by major state, framed as design constraints to brief packaging teams with — not legal advice.
-2. **Cultivar and chemotype stability: genetics as a product spec** — How much of finished-product variance is genetic vs environmental; what seed/clone sourcing and chemotype verification mean for brands buying biomass.
-3. **Irrigation and substrate systems: coco, rockwool, living soil** — Compare the controlled evidence on yield, consistency, cost, and failure modes across the three dominant substrate strategies.
-4. **Integrated pest management and microbial control for licensed cultivation** — Predatory controls, UV-C, and sanitation protocols vs the state microbial testing limits they have to pass; what the evidence supports at commercial scale.
-5. **Extraction inputs: how biomass quality decisions price into oil** — Fresh-frozen vs cured material, storage before extraction, and grade segregation — the upstream choices that determine extract cost and quality.
+1. **Cultivar and chemotype stability: genetics as a product spec** — How much of finished-product variance is genetic vs environmental; what seed/clone sourcing and chemotype verification mean for brands buying biomass.
+2. **Irrigation and substrate systems: coco, rockwool, living soil** — Compare the controlled evidence on yield, consistency, cost, and failure modes across the three dominant substrate strategies.
+3. **Integrated pest management and microbial control for licensed cultivation** — Predatory controls, UV-C, and sanitation protocols vs the state microbial testing limits they have to pass; what the evidence supports at commercial scale.
+4. **Extraction inputs: how biomass quality decisions price into oil** — Fresh-frozen vs cured material, storage before extraction, and grade segregation — the upstream choices that determine extract cost and quality.
 
 ## Done
 
+- 2026-12-14 — **Packaging and Claims Compliance as a Design Input, 2026** (`briefs/packaging-claims-compliance-design-input-2026.html`)
 - 2026-12-07 — **Concentrates' Niche: Who Is Still Buying, and What Premium Means There** (`briefs/concentrates-niche-premium-2026.html`)
 - 2026-11-30 — **Regulatory Watch Update: The Stay, the Missing FDA Lists, and the State Hemp Split** (`briefs/regulatory-watch-update-november-2026.html`)
 
